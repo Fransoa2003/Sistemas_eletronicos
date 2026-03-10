@@ -1,0 +1,458 @@
+(footprint "LED_LTL-4233_LTO"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "LTL-4233 ")
+	(property "Reference" "REF**"
+		(at 1.27 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5499dd82-7549-4e55-ba7f-25f6cdd7bd8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_LTL-4233_LTO"
+		(at 1.27 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c633934b-68c6-4864-9bec-934bd8358503")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ddb84319-cf98-49b8-ad46-95b7edc110c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f930d85-3a95-4340-8b72-48532f1cf8a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.921 -0.635)
+		(end -2.921 0.635)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "439b8a41-7669-4ca9-a437-238bfb15877b")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.635)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "32f1d64e-8b95-4064-99bd-0835a00ce5e4")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.508)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5aae83f8-6e83-4f59-a6bf-b2cfd899ba91")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.381)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "88e7f6e6-76dd-4b72-aa8f-aa882ea1d492")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.254)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "474a7a31-959b-4d73-a776-ee2cc3efe2d1")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de123fea-5f48-4c76-816e-608b3591fde1")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a88498ca-97c9-4a57-8e19-4a4e86f6257f")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.254)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a0ff041-a69c-42e1-b067-6e25f5db744d")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.381)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2984a13-b4dc-45a4-b0c1-12ef2def411c")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.508)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "efb404f7-b6aa-48db-b4ee-f1d7992a06e0")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.635)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71fad6e2-8e4a-4cea-bbb0-17b83fc38193")
+	)
+	(fp_line
+		(start -2.159 -0.635)
+		(end -2.159 0.635)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5fe8de06-b183-4acb-b42c-668f33fe0b28")
+	)
+	(fp_line
+		(start -1.905 0)
+		(end -3.175 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eae3f05b-9dce-4d65-8a13-64d011fcc92b")
+	)
+	(fp_circle
+		(center 1.27 0)
+		(end 4.191 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3c827564-fe25-4e92-b629-19bc75f79547")
+	)
+	(fp_line
+		(start -1.778 -1.255059)
+		(end 0.014941 -3.048)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ecda8e6a-533c-4726-89fd-61f133e9ccf5")
+	)
+	(fp_line
+		(start -1.778 1.255059)
+		(end -1.778 -1.255059)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dc1af7c9-a290-43a4-8854-6f8c9b91d75e")
+	)
+	(fp_line
+		(start 0.014941 -3.048)
+		(end 2.525059 -3.048)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5e5b1878-f2aa-4166-87e0-045762f41467")
+	)
+	(fp_line
+		(start 0.014941 3.048)
+		(end -1.778 1.255059)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02dedbb5-83fa-462b-aa29-b1365a9ae46f")
+	)
+	(fp_line
+		(start 2.525059 -3.048)
+		(end 4.318 -1.255059)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ac9d1912-e885-4c4c-a841-5a8de50a13c7")
+	)
+	(fp_line
+		(start 2.525059 3.048)
+		(end 0.014941 3.048)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "77de69d2-36d3-4d71-96ae-f290ba355ecf")
+	)
+	(fp_line
+		(start 4.318 -1.255059)
+		(end 4.318 1.255059)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f2f156db-b1ea-47b3-ba5c-1c305902bd02")
+	)
+	(fp_line
+		(start 4.318 1.255059)
+		(end 2.525059 3.048)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c51572d-1233-4e18-89a8-a5720f0a95fe")
+	)
+	(fp_line
+		(start -2.921 -0.635)
+		(end -2.921 0.635)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "df2c7d6d-025f-44f7-bdc5-731cb47920df")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.635)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97e6ce84-98f8-4156-b278-edde7a37cc37")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.508)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "78e79f62-ba2b-45e1-88aa-3dd39a4f6300")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.381)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3389324e-c59d-49df-bf48-baa225242e08")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.254)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ec846320-ee09-496f-960f-856ec45cf52f")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 -0.127)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43662f19-dd34-468f-b333-59ca4b8984b0")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.127)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f73d684f-0d4f-4fb2-b2ef-d69e19ae8118")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.254)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e4f56c6-9232-4a17-b400-45c1ed8f8805")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.381)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3febf147-9049-4418-87ea-a6354fa94440")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.508)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "96d85bc5-b400-4f46-9320-110163a01af3")
+	)
+	(fp_line
+		(start -2.921 0)
+		(end -2.159 0.635)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a15496c0-1d86-440d-8bcd-450104735c65")
+	)
+	(fp_line
+		(start -2.159 -0.635)
+		(end -2.159 0.635)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25039a69-3a17-4e50-9273-a2be9175b568")
+	)
+	(fp_line
+		(start -1.905 0)
+		(end -3.175 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5e9f30e-967f-4726-bce3-067fab551162")
+	)
+	(fp_circle
+		(center 1.27 0)
+		(end 4.064 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "87a4f451-2a2b-4046-9660-074eaf83ee30")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.27 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f33abdd2-01ea-43b8-abff-1ad539c6faaf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.27 1.27)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "06d01005-2cbb-42a2-b351-3d0d097cb329")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.27 1.27)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "af7f7b44-c7dc-4582-a0a0-c0f904eb292a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/library/LED_LTL-4233_LTO.pretty/LED_LTL-4233_LTO.step"
+		(offset
+			(xyz 0 0 0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
